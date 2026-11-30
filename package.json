@@ -42,25 +42,25 @@
     "@2bad/axiom": "2.1.0",
     "@2bad/tsconfig": "4.0.0",
     "@arethetypeswrong/cli": "0.18.5",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
-    "fast-check": "4.10.3",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "fast-check": "4.11.0",
     "fast-xml-parser": "5.12.1",
-    "npm-run-all2": "9.0.4",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "npm-run-all2": "9.1.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "publint": "0.3.25",
     "tsdown": "0.23.7",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.22.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": ">=26"
   },
   "volta": {
     "node": "26.13.1",
-    "pnpm": "12.22.0"
+    "pnpm": "12.23.0"
   }
 }
